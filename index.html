@@ -101,12 +101,19 @@
       max-width: 550px;
     }
 
-    .hero-image {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 300px;
-    }
+  .hero-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-picture {
+  width: 100%;
+  max-width: 430px;
+  height: 340px;
+  object-fit: contain;
+  border-radius: 20px;
+}
 
     .hedgehog-placeholder {
       width: min(100%, 390px);
@@ -237,11 +244,12 @@
         <a class="button" href="#kontakt">Kontakt aufnehmen</a>
       </div>
 
-      <div class="hero-image">
-        <div class="hedgehog-placeholder" aria-label="Igel">
-          🦔
-        </div>
-      </div>
+     <div class="hero-image">
+  <img
+    src="Jedes%20Leben%20z%C3%A4hlt%20%E2%80%93%20Igelhilfe%20mit%20Herz.png"
+    alt="Jedes Leben zählt – Igelhilfe mit Herz"
+    class="hero-picture">
+</div>
 
     </div>
 
