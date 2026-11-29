@@ -248,11 +248,17 @@
     <p>Impressum und Datenschutz vor Veröffentlichung ergänzen.</p>
   </footer>
 <script>
-  // Beim normalen Neuladen immer ganz oben starten
-  if (performance.getEntriesByType("navigation")[0]?.type === "reload") {
+  // Browser soll die alte Scrollposition nicht wiederherstellen
+  if ("scrollRestoration" in history) {
     history.scrollRestoration = "manual";
-    window.scrollTo(0, 0);
   }
+
+  // Beim normalen Laden immer ganz oben beginnen
+  window.addEventListener("load", function () {
+    if (!window.location.hash) {
+      window.scrollTo(0, 0);
+    }
+  });
 </script>
 </body>
 </html>
