@@ -20,8 +20,7 @@
       line-height: 1.8;
     }
 
-    /* Kopfbereich */
-
+    /* Weißer Kopfbereich */
     header {
       padding: 18px 6%;
       background: white;
@@ -69,21 +68,19 @@
       color: #304737;
     }
 
-    /* Großes Begrüßungsbild */
-
+    /* Großer Banner */
     .hero-bilder {
       width: 100%;
       background: #e5ecdf;
     }
 
     .banner-bild {
+      display: block;
       width: 100%;
       height: auto;
-      display: block;
     }
 
-    /* Über uns */
-
+    /* Seitenabschnitte */
     section {
       padding: 45px 7%;
     }
@@ -93,17 +90,17 @@
       margin-top: 0;
     }
 
+    /* Zweites Igelbild */
     .igel-bild {
+      display: block;
       width: 100%;
       max-width: 850px;
       height: auto;
-      display: block;
       margin: 25px auto;
       border-radius: 16px;
     }
 
     /* Unsere Arbeit */
-
     .services {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
@@ -118,13 +115,11 @@
     }
 
     /* Kontakt */
-
     .contact {
       background: #edf1e8;
     }
 
     /* Fußbereich */
-
     footer {
       background: #304737;
       color: white;
@@ -137,7 +132,6 @@
     }
 
     /* Handyansicht */
-
     @media (max-width: 650px) {
       header {
         padding: 16px 5%;
@@ -165,18 +159,11 @@
       h2 {
         font-size: 25px;
       }
-
-      .igel-bild {
-        width: 100%;
-        height: auto;
-      }
     }
   </style>
 </head>
 
 <body>
-
-  <!-- Kopfbereich bleibt erhalten -->
 
   <header>
     <div class="header-text">
@@ -196,28 +183,25 @@
 
   <main>
 
-    <!-- Neues großes Begrüßungsbild -->
-
+    <!-- Banner direkt unter dem Kopfbereich -->
     <div class="hero-bilder">
       <img
-        src="igel-banner.png"
+        src="./igel-banner.png"
         alt="Jedes Leben zählt – Igelpflege und Auffangstation"
         class="banner-bild">
     </div>
 
     <!-- Zweites Igelbild -->
-
     <section id="ueber-uns">
       <h2>Mit Herz für Igel</h2>
 
       <img
-        src="igel-in-not.jpg"
+        src="./igel-in-not.jpg"
         alt="Stacheliger Gartenbewohner in Not"
         class="igel-bild">
     </section>
 
     <!-- Unsere Arbeit -->
-
     <section id="angebote">
       <h2>Unsere Arbeit</h2>
 
@@ -251,7 +235,6 @@
     </section>
 
     <!-- Kontakt -->
-
     <section class="contact" id="kontakt">
       <h2>Kontakt</h2>
 
@@ -271,8 +254,6 @@
     </section>
 
   </main>
-
-  <!-- Fußbereich -->
 
   <footer>
     <p>🦔 Jedes Leben zählt – Igel-Pflege und Auffangstation</p>
