@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="de">
 <head>
@@ -5,58 +6,93 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Jedes Leben zählt – Igel-Pflege und Auffangstation in 55566 Bad Sobernheim.">
   <title>Jedes Leben zählt | Igel-Auffangstation</title>
+
   <style>
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
       font-family: Arial, sans-serif;
       color: #304737;
       background: #fbfaf6;
-      line-height: 2.0;
+      line-height: 1.8;
     }
-header {
-  padding: 18px 6%;
-  background: white;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: start;
-  gap: 20px;
-}
-.logo {
-  font-size: 21px;
-  font-weight: bold;
-  min-width: 0;
-}
-.logo small {
-  display: block;
-  font-size: 16px;
-  font-weight: normal;
-  line-height: 1.5;
-}
-nav {
-  justify-self: end;
-  align-self: start;
-  flex-shrink: 0;
-}
-    .logo { font-size: 21px; font-weight: bold; }
-    .logo small { display: block; font-size: 13px; font-weight: normal; }
-    nav a { color: #304737; margin: 0 8px; text-decoration: none; }
+
+    header {
+      padding: 18px 6%;
+      background: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .header-text {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .logo {
+      font-size: 23px;
+      font-weight: bold;
+      line-height: 1.4;
+    }
+
+    .willkommen-text {
+      display: block;
+      font-size: 15px;
+      font-weight: normal;
+      line-height: 1.5;
+      margin-top: 5px;
+    }
+
+    nav {
+      flex-shrink: 0;
+    }
+
+    nav a {
+      text-decoration: none;
+    }
+
+    .nav-button {
+      display: inline-block;
+      background: #304737;
+      color: white;
+      padding: 10px 28px;
+      border: 2px solid #304737;
+      border-radius: 28px;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    .nav-button:hover {
+      background: transparent;
+      color: #304737;
+    }
+
     .hero {
       background: #e5ecdf;
       text-align: center;
       padding: 65px 20px;
     }
-   .hero h1 {
-  font-size: clamp(38px, 7vw, 58px);
-  margin: 0 0 18px;
-  line-height: 1.2;
-}
+
+    .hero h1 {
+      font-size: clamp(38px, 7vw, 58px);
+      margin: 0 0 18px;
+      line-height: 1.2;
+    }
+
     .hero p {
-  font-size: 24px;
-  max-width: 700px;
-  margin: 0 auto 24px;
-  line-height: 1.6;
-}
+      font-size: 24px;
+      max-width: 700px;
+      margin: 0 auto 24px;
+      line-height: 1.6;
+    }
+
     .button {
       display: inline-block;
       background: #304737;
@@ -64,74 +100,111 @@ nav {
       padding: 12px 24px;
       border-radius: 28px;
       text-decoration: none;
-    }.nav-button {
-  display: inline-block;
-  background: #304737;
-  color: white;
-  padding: 10px 28px;
-  border: 2px solid #304737;
-  border-radius: 28px;
-  text-decoration: none;
-  font-size: 17px;
-  font-weight: bold;
-  transition: 0.2s;
-}
+    }
 
-.nav-button:hover {
-  background: transparent;
-  color: #304737;
-}
-    section { padding: 45px 7%; }
-    h2 { font-size: 29px; margin-top: 0; }
+    section {
+      padding: 45px 7%;
+    }
+
+    h2 {
+      font-size: 29px;
+      margin-top: 0;
+    }
+
     .services {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
       gap: 22px;
     }
+
     .service {
       background: white;
       padding: 20px;
       border-radius: 12px;
       border: 1px solid #e3e7dc;
     }
-    .contact { background: #edf1e8; }
+
+    .contact {
+      background: #edf1e8;
+    }
+
     footer {
       background: #304737;
       color: white;
       text-align: center;
       padding: 25px 15px;
     }
-    footer a { color: white; }
-    .willkommen-text {
-  font-size: 16px;
-  line-height: 1.6;
-  font-weight: normal;
-  display: block;
-}
+
+    footer a {
+      color: white;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        align-items: flex-start;
+        gap: 12px;
+        padding: 16px 5%;
+      }
+
+      .logo {
+        font-size: 19px;
+      }
+
+      .willkommen-text {
+        font-size: 13px;
+      }
+
+      .nav-button {
+        padding: 8px 15px;
+        font-size: 15px;
+      }
+
+      .hero {
+        padding: 45px 18px;
+      }
+
+      .hero p {
+        font-size: 19px;
+      }
+    }
   </style>
 </head>
+
 <body>
+
   <header>
-    <div class="logo">🦔 Willkommen bei „Jedes Leben zählt“. 
-   <small class="willkommen-text">
-  Unsere Auffangstation befindet sich in 55566 Bad Sobernheim.
-  Hier möchten wir unsere Arbeit für Igel vorstellen und über den
-  Schutz dieser kleinen Wildtiere informieren.
-</small>
-   <nav>
-  <a href="#kontakt" class="nav-button">Kontakt</a>
-</nav>
+    <div class="header-text">
+      <div class="logo">🦔 Jedes Leben zählt</div>
+
+      <small class="willkommen-text">
+        Unsere Auffangstation befindet sich in 55566 Bad Sobernheim.
+        Hier möchten wir unsere Arbeit für Igel vorstellen und über den
+        Schutz dieser kleinen Wildtiere informieren.
+      </small>
+    </div>
+
+    <nav>
+      <a href="#kontakt" class="nav-button">Kontakt</a>
+    </nav>
   </header>
 
   <main>
+
     <div class="hero">
       <p>Igel-Pflege und Auffangstation · Bad Sobernheim</p>
-     <img
-  src="Jedes%20Leben%20z%C3%A4hlt%20%E2%80%93%20Igelhilfe%20mit%20Herz.png"
-  alt="Jedes Leben zählt – Igelhilfe mit Herz"
-  style="width:100%;max-width:700px;height:auto;display:block;margin:20px auto;border-radius:16px;">
+
+      <img
+        src="Jedes%20Leben%20z%C3%A4hlt%20%E2%80%93%20Igelhilfe%20mit%20Herz.png"
+        alt="Jedes Leben zählt – Igelhilfe mit Herz"
+        style="width:100%;max-width:700px;height:auto;display:block;margin:20px auto;border-radius:16px;">
+
       <h1>Jedes Leben zählt.</h1>
-      <p>Wir möchten hilfsbedürftigen Igeln helfen – mit Herz, Sorgfalt und Engagement.</p>
+
+      <p>
+        Wir möchten hilfsbedürftigen Igeln helfen – mit Herz,
+        Sorgfalt und Engagement.
+      </p>
+
       <a class="button" href="#kontakt">Kontakt aufnehmen</a>
     </div>
 
@@ -141,19 +214,33 @@ nav {
 
     <section id="angebote">
       <h2>Unsere Arbeit</h2>
+
       <div class="services">
+
         <div class="service">
           <h3>🩺 Hilfe für Igel</h3>
-          <p>Informationen und Unterstützung für hilfsbedürftige Igel nach unseren Möglichkeiten.</p>
+          <p>
+            Informationen und Unterstützung für hilfsbedürftige Igel
+            nach unseren Möglichkeiten.
+          </p>
         </div>
+
         <div class="service">
           <h3>🏡 Pflege und Schutz</h3>
-          <p>Wir setzen uns für eine sichere und verantwortungsvolle Versorgung ein.</p>
+          <p>
+            Wir setzen uns für eine sichere und verantwortungsvolle
+            Versorgung ein.
+          </p>
         </div>
+
         <div class="service">
           <h3>🍃 Zurück in die Natur</h3>
-          <p>Das Ziel ist, geeignete Igel nach Möglichkeit wieder in die Natur zu entlassen.</p>
+          <p>
+            Das Ziel ist, geeignete Igel nach Möglichkeit wieder
+            in die Natur zu entlassen.
+          </p>
         </div>
+
       </div>
     </section>
 
@@ -165,6 +252,7 @@ nav {
       <p>E-Mail: Bitte E-Mail-Adresse ergänzen</p>
       <p>Bitte vereinbare vor einem Besuch telefonisch einen Termin.</p>
     </section>
+
   </main>
 
   <footer>
@@ -172,5 +260,6 @@ nav {
     <p>55566 Bad Sobernheim</p>
     <p>Impressum und Datenschutz vor Veröffentlichung ergänzen.</p>
   </footer>
+
 </body>
 </html>
