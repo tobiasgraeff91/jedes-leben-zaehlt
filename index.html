@@ -4,19 +4,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <meta name="description" content="Jedes Leben zählt – Igel-Pflege und Auffangstation in 55566 Bad Sobernheim.">
-
   <title>Jedes Leben zählt | Igel-Auffangstation</title>
 
   <style>
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    html { scroll-behavior: smooth; }
 
     body {
       margin: 0;
@@ -26,7 +20,6 @@
       line-height: 1.8;
     }
 
-    /* Weißer Kopfbereich */
     header {
       padding: 18px 6%;
       background: white;
@@ -36,10 +29,7 @@
       gap: 25px;
     }
 
-    .header-text {
-      flex: 1;
-      min-width: 0;
-    }
+    .header-text { flex: 1; min-width: 0; }
 
     .logo {
       font-size: 23px;
@@ -72,7 +62,6 @@
       color: #304737;
     }
 
-    /* Banner */
     .hero-bilder {
       width: 100%;
       position: relative;
@@ -85,8 +74,6 @@
       height: auto;
     }
 
-    /* Unsichtbarer anklickbarer Bereich
-       genau über dem Button "Mehr über uns" */
     .banner-ueber-uns {
       position: absolute;
       left: 4.5%;
@@ -103,7 +90,6 @@
       outline-offset: 3px;
     }
 
-    /* Großes Seitenbild */
     .seitenbild {
       width: 100%;
       margin: 0;
@@ -117,7 +103,6 @@
       height: auto;
     }
 
-    /* Kontaktbereich */
     .contact {
       background: #edf1e8;
       padding: 45px 7%;
@@ -128,7 +113,6 @@
       margin-top: 0;
     }
 
-    /* Fußbereich */
     footer {
       background: #304737;
       color: white;
@@ -138,9 +122,12 @@
 
     footer a {
       color: white;
+      text-decoration: underline;
+      margin: 0 8px;
     }
 
-    /* Handyansicht */
+    footer a:hover { color: #dce8d5; }
+
     @media (max-width: 650px) {
       header {
         padding: 16px 5%;
@@ -148,37 +135,27 @@
         gap: 12px;
       }
 
-      .logo {
-        font-size: 19px;
-      }
+      .logo { font-size: 19px; }
 
-      .willkommen-text {
-        font-size: 13px;
-      }
+      .willkommen-text { font-size: 13px; }
 
       .nav-button {
         padding: 8px 15px;
         font-size: 14px;
       }
 
-      .contact {
-        padding: 35px 5%;
-      }
+      .contact { padding: 35px 5%; }
 
-      .contact h2 {
-        font-size: 25px;
-      }
+      .contact h2 { font-size: 25px; }
     }
   </style>
 </head>
 
 <body>
 
-  <!-- Weißer Kopfbereich -->
   <header>
     <div class="header-text">
       <div class="logo">🦔 Jedes Leben zählt</div>
-
       <small class="willkommen-text">
         Unsere Auffangstation befindet sich in 55566 Bad Sobernheim.
         Hier möchten wir unsere Arbeit für Igel vorstellen und über den
@@ -193,9 +170,7 @@
 
   <main>
 
-    <!-- Banner mit anklickbarem Button -->
     <div class="hero-bilder">
-
       <img
         src="./igel-banner.png"
         alt="Igel Pflege und Auffangstation – Jedes Leben zählt"
@@ -206,21 +181,15 @@
         class="banner-ueber-uns"
         aria-label="Mehr über uns erfahren">
       </a>
-
     </div>
 
-    <!-- Großes Bild direkt unter dem Banner -->
     <div class="seitenbild" id="ueber-uns">
-
       <img
         src="./igel-seitenbereich.png"
         alt="Mit Herz für Igel – Über uns und unsere Leistungen">
-
     </div>
 
-    <!-- Kontakt -->
     <section class="contact" id="kontakt">
-
       <h2>Kontakt</h2>
 
       <p>
@@ -229,40 +198,41 @@
 
       <p><strong>Standort:</strong> 55566 Bad Sobernheim</p>
 
-      <p>Telefon: Bitte Kontaktnummer ergänzen</p>
-
-      <p>E-Mail: Bitte E-Mail-Adresse ergänzen</p>
+      <p>Telefon: [Telefonnummer ergänzen]</p>
+      <p>E-Mail: [E-Mail-Adresse ergänzen]</p>
 
       <p>
         Bitte vereinbare vor einem Besuch telefonisch einen Termin.
       </p>
-
     </section>
 
   </main>
 
-  <!-- Fußbereich -->
   <footer>
     <p>🦔 Jedes Leben zählt – Igel-Pflege und Auffangstation</p>
     <p>55566 Bad Sobernheim</p>
-    <p>Impressum und Datenschutz vor Veröffentlichung ergänzen.</p>
-  </footer>
-<script>
-  // Alte Scrollposition des Browsers deaktivieren
-  if ("scrollRestoration" in history) {
-    history.scrollRestoration = "manual";
-  }
 
-  // Beim Öffnen oder Neuladen oben beginnen,
-  // außer ein Besucher hat bewusst einen Link angeklickt.
-  window.addEventListener("pageshow", function () {
-    if (
-      window.location.hash === "" ||
-      window.location.hash === "#"
-    ) {
-      window.scrollTo(0, 0);
+    <p>
+      <a href="./impressum.html">Impressum</a>
+      |
+      <a href="./datenschutz.html">Datenschutz</a>
+    </p>
+  </footer>
+
+  <script>
+    if ("scrollRestoration" in history) {
+      history.scrollRestoration = "manual";
     }
-  });
-</script>
+
+    window.addEventListener("pageshow", function () {
+      if (
+        window.location.hash === "" ||
+        window.location.hash === "#"
+      ) {
+        window.scrollTo(0, 0);
+      }
+    });
+  </script>
+
 </body>
 </html>
