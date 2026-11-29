@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="de">
 <head>
@@ -15,20 +14,104 @@
       background: #fbfaf6;
       line-height: 2.0;
     }
-<header>
-  <div class="header-text">
-    <div class="logo">🦔 Jedes Leben zählt</div>
-    <small class="willkommen-text">
-      Unsere Auffangstation befindet sich in 55566 Bad Sobernheim.
-      Hier möchten wir unsere Arbeit für Igel vorstellen und über den
-      Schutz dieser kleinen Wildtiere informieren.
-    </small>
-  </div>
+header {
+  padding: 18px 6%;
+  background: white;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 20px;
+}
+.logo {
+  font-size: 21px;
+  font-weight: bold;
+  min-width: 0;
+}
+.logo small {
+  display: block;
+  font-size: 16px;
+  font-weight: normal;
+  line-height: 1.5;
+}
+nav {
+  justify-self: end;
+  align-self: start;
+  flex-shrink: 0;
+}
+    .logo { font-size: 21px; font-weight: bold; }
+    .logo small { display: block; font-size: 13px; font-weight: normal; }
+    nav a { color: #304737; margin: 0 8px; text-decoration: none; }
+    .hero {
+      background: #e5ecdf;
+      text-align: center;
+      padding: 65px 20px;
+    }
+   .hero h1 {
+  font-size: clamp(38px, 7vw, 58px);
+  margin: 0 0 18px;
+  line-height: 1.2;
+}
+    .hero p {
+  font-size: 24px;
+  max-width: 700px;
+  margin: 0 auto 24px;
+  line-height: 1.6;
+}
+    .button {
+      display: inline-block;
+      background: #304737;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 28px;
+      text-decoration: none;
+    }.nav-button {
+  display: inline-block;
+  background: #304737;
+  color: white;
+  padding: 10px 28px;
+  border: 2px solid #304737;
+  border-radius: 28px;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: bold;
+  transition: 0.2s;
+}
 
-  <nav>
-    <a href="#kontakt" class="nav-button">Kontakt</a>
-  </nav>
-</header>
+.nav-button:hover {
+  background: transparent;
+  color: #304737;
+}
+    section { padding: 45px 7%; }
+    h2 { font-size: 29px; margin-top: 0; }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 22px;
+    }
+    .service {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid #e3e7dc;
+    }
+    .contact { background: #edf1e8; }
+    footer {
+      background: #304737;
+      color: white;
+      text-align: center;
+      padding: 25px 15px;
+    }
+    footer a { color: white; }
+    .willkommen-text {
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: normal;
+  display: block;
+}
+  </style>
+</head>
+<body>
+  <header>
     <div class="logo">🦔 Willkommen bei „Jedes Leben zählt“. 
    <small class="willkommen-text">
   Unsere Auffangstation befindet sich in 55566 Bad Sobernheim.
@@ -38,41 +121,6 @@
    <nav>
   <a href="#kontakt" class="nav-button">Kontakt</a>
 </nav>
-    header {
-  padding: 18px 6%;
-  background: white;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 25px;
-}
-
-.header-text {
-  flex: 1;
-  min-width: 0;
-}
-
-.logo {
-  font-size: 23px;
-  font-weight: bold;
-  line-height: 1.4;
-}
-
-.willkommen-text {
-  display: block;
-  font-size: 15px;
-  font-weight: normal;
-  line-height: 1.5;
-  margin-top: 5px;
-}
-
-nav {
-  flex-shrink: 0;
-}
-
-nav a {
-  text-decoration: none;
-}
   </header>
 
   <main>
