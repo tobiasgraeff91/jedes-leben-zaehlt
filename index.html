@@ -15,31 +15,28 @@
       background: #fbfaf6;
       line-height: 2.0;
     }
-   header {
+header {
   padding: 18px 6%;
   background: white;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: nowrap;
-  gap: 15px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 20px;
 }
-
 .logo {
   font-size: 21px;
   font-weight: bold;
-  flex: 1;
+  min-width: 0;
 }
-
 .logo small {
   display: block;
   font-size: 16px;
   font-weight: normal;
   line-height: 1.5;
 }
-
 nav {
-  margin-left: auto;
+  justify-self: end;
+  align-self: start;
   flex-shrink: 0;
 }
     .logo { font-size: 21px; font-weight: bold; }
