@@ -247,6 +247,12 @@
     <p>55566 Bad Sobernheim</p>
     <p>Impressum und Datenschutz vor Veröffentlichung ergänzen.</p>
   </footer>
-
+<script>
+  // Beim normalen Neuladen immer ganz oben starten
+  if (performance.getEntriesByType("navigation")[0]?.type === "reload") {
+    history.scrollRestoration = "manual";
+    window.scrollTo(0, 0);
+  }
+</script>
 </body>
 </html>
